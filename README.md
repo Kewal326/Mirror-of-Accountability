@@ -22,8 +22,10 @@ The app monitors system unlock events. When you open your Mac, the Mirror of Acc
 1.  Go to the **Releases** section of this GitHub repository.
 2.  Download the `MirrorOfAccountability.zip` file.
 3.  Unzip the file and move `MirrorOfAccountability.app` to your **Applications** folder.
-4.  **First Launch**: Right-click the app and select **Open** (this bypasses the macOS unsigned developer warning).
-5.  **Permissions**: Grant access to the **Camera**, **Microphone**, and **Speech Recognition** when prompted.
+4.  **First Launch**: Right-click the app and select **Done** (this bypasses the macOS unsigned developer warning).
+5.  **Authorize:** Go to your Mac's System Settings > Privacy & Security.
+6.  **Open Anyway:** Scroll down to the Security section. You will see a note saying the app was blocked. Click the Open Anyway button and enter your password.
+7.  **Permissions**: Grant access to the **Camera**, **Microphone**, and **Speech Recognition** when prompted.
 
 ### For Developers (Build from Source)
 1.  Clone this repository: `git clone https://github.com/yourusername/MirrorOfAccountability.git`
