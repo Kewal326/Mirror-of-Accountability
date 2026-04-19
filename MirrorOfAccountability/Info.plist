@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Speech recognition is used to verify your confession.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Microphone is required for the confession module.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Camera is required to track your pushups for accountability.</string>
+	<key>LSUIElement</key>
+	<false/>
+</dict>
+</plist>
